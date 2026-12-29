@@ -13,7 +13,6 @@ class DiceRoller extends StatefulWidget {
   }
 
 }
-
 class _DiceRoller extends State<DiceRoller> {
 
   var currentDiceRoll = randomizer.nextInt(6) + 1;
